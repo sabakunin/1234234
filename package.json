@@ -1,0 +1,11 @@
+{
+  "name": "crypto-miniapp",
+  "private": true,
+  "description": "Telegram Mini App (static). Боты Python деплоятся отдельно.",
+  "scripts": {
+    "deploy": "vercel deploy --prod",
+    "deploy:vercel": "vercel deploy --prod --yes",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down"
+  }
+}

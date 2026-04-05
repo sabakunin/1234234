@@ -1,0 +1,10 @@
+bot.py
+admin_bot.py
+bot-requirements.txt
+README.md
+*.db
+Dockerfile
+docker-compose.yml
+nginx
+.env
+run-stack.ps1
